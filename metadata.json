@@ -1,0 +1,6 @@
+{
+  "name": "SKY Prosperity Global",
+  "description": "An integrated global ecosystem uniting sustainable hospitality and wellness (SKY Prosperity Club), environmental technology (NatureChain WEB4), and cross-border business consulting (Global PMC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
